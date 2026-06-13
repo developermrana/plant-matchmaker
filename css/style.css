@@ -1,0 +1,46 @@
+/* 2. Full container wide navigation menu with mouse hover effect overrides */
+.main-navbar .navbar-nav .nav-link {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+  padding: 10px 20px;
+  border-radius: 4px;
+}
+
+.main-navbar .navbar-nav .nav-link:hover {
+  background-color: #157347 !important; /* Darker Green shade */
+  color: #ffffff !important;
+}
+
+/* Chat display window configuration */
+.chat-box-display {
+  height: 150px;
+  overflow-y: auto;
+}
+
+/* 5. Unordered list band members using completely raw CSS styles (Without framework help) */
+.custom-band-list {
+  list-style-type: none; /* Removes standard bullets */
+  padding: 0;
+  margin: 20px 0;
+  max-width: 500px;
+}
+
+.custom-band-list li {
+  background-color: #f4fbf7; /* Custom Background color */
+  border: 2px solid #28a745; /* Custom Border */
+  border-radius: 8px; /* Custom Radius */
+  padding: 15px;
+  margin-bottom: 12px;
+  color: #333333;
+  font-family: Arial, sans-serif;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Mouse hover effect configuration without framework help */
+.custom-band-list li:hover {
+  background-color: #d4edda; /* Shifts color on hover */
+  border-color: #1e7e34;
+  transform: translateX(5px); /* Slight movement effect */
+  cursor: pointer;
+}

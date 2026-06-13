@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plant Matchmaker - Product Details</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/custom-style.css" />
+  </head>
+  <body>
+    <div class="bg-dark text-white text-center py-2 fs-7" id="datetime-bar">
+      Loading date & time...
+    </div>
+
+    <!-- Navigation Menu -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-dark w-100 sticky-top main-navbar"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold" href="index.html">Plant Matchmaker</a>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="product.html">Product</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container my-5">
+      <div class="row">
+        <!--  Short Video Section -->
+        <div class="col-md-6 mb-4">
+          <h2 class="text-info">Monstera Deliciosa</h2>
+          <p class="text-muted">
+            Watch its growth stages and care routine below:
+          </p>
+          <div
+            class="ratio ratio-16x9 border rounded shadow-sm bg-black overflow-hidden"
+          >
+            <video controls muted autoplay loop>
+              <source
+                src="https://assets.mixkit.co/videos/preview/mixkit-watering-a-potted-plant-4418-large.mp4"
+                type="video/mp4"
+              />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+
+        <!-- Product Specifications -->
+        <div class="col-md-6">
+          <div class="p-4 bg-light border rounded shadow-sm">
+            <h4 class="mb-3 text-info">Plant Specifications</h4>
+            <p><strong>Light Requirements:</strong> Bright Indirect Sunlight</p>
+            <p>
+              <strong>Watering:</strong> Every 1-2 weeks (allow soil to dry out)
+            </p>
+            <p class="text-danger">
+              <strong>Toxicity Level:</strong> Toxic to cats and dogs (Keep away
+              from pets!)
+            </p>
+            <p>
+              <strong>Repotting Recommendations:</strong> Repot every 18-24
+              months into a larger container.
+            </p>
+
+            <hr />
+
+            <form id="cart-form">
+              <div class="mb-3">
+                <label class="form-label d-block font-weight-bold"
+                  ><strong>1.b.ii. Select Plant Size:</strong></label
+                >
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="size"
+                    id="sizeS"
+                    value="Small"
+                    checked
+                  />
+                  <label class="form-check-label" href="#sizeS"
+                    >Small ($15)</label
+                  >
+                </div>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="size"
+                    id="sizeM"
+                    value="Medium"
+                  />
+                  <label class="form-check-label" href="#sizeM"
+                    >Medium ($30)</label
+                  >
+                </div>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="size"
+                    id="sizeL"
+                    value="Large"
+                  />
+                  <label class="form-check-label" href="#sizeL"
+                    >Large ($50)</label
+                  >
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <label class="form-label d-block"
+                  ><strong>Add-on Options:</strong></label
+                >
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="addPot"
+                    value="Premium Ceramic Pot"
+                  />
+                  <label class="form-check-label" for="addPot"
+                    >Premium Ceramic Pot (+$10)</label
+                  >
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="addStand"
+                    value="Wooden Plant Stand"
+                  />
+                  <label class="form-check-label" for="addStand"
+                    >Wooden Plant Stand (+$12)</label
+                  >
+                </div>
+              </div>
+
+              <!-- Add to cart button -->
+              <button
+                type="button"
+                class="btn btn-success btn-lg w-100"
+                onclick="alert('Item successfully added to cart!')"
+              >
+                Add to Cart
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plant Parent Tips Section -->
+      <section class="mt-5">
+        <h3 class="text-info mb-4">
+          💬 Plant Parent Tips & Community Experiences
+        </h3>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Sarah M.</h5>
+                <p class="card-text">
+                  "My Monstera grew three new leaves after moving it 2 feet
+                  closer to my east-facing window! Highly recommend bright
+                  indirect light."
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">David K.</h5>
+                <p class="card-text">
+                  "Make sure to clean the dust off the wide leaves with a damp
+                  cloth every month. Helps them photosynthesize better!"
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+      <p class="mb-0">&copy; 2026 Blooming Oasis. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

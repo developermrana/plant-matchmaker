@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plant Matchmaker - Contact Us</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/custom-style.css" />
+  </head>
+  <body>
+    <div class="bg-dark text-white text-center py-2 fs-7" id="datetime-bar">
+      Loading date & time...
+    </div>
+
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-dark w-100 sticky-top main-navbar"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold" href="index.html">Plant Matchmaker</a>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="product.html">Product</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="contact.html">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container my-5">
+      <div class="row g-5">
+        <!--  Contact Form & Email Address -->
+        <div class="col-md-6">
+          <h2 class="text-info mb-3">Get in Touch</h2>
+          <p>
+            Have general questions? Email us directly at:
+            <a href="mailto:support@bloomingoasis.com" class="text-info fw-bold"
+              >support@bloomingoasis.com</a
+            >
+          </p>
+
+          <!--Confirmation popup window via JavaScript setup -->
+          <form id="contact-form" class="mt-4">
+            <div class="mb-3">
+              <label for="userName" class="form-label">Full Name</label>
+              <input
+                type="text"
+                class="form-line form-control"
+                id="userName"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <label for="userEmail" class="form-label">Email Address</label>
+              <input
+                type="email"
+                class="form-control"
+                id="userEmail"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <label for="userMessage" class="form-label">Message</label>
+              <textarea
+                class="form-control"
+                id="userMessage"
+                rows="4"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-success w-100">
+              Submit Inquiry
+            </button>
+          </form>
+        </div>
+
+        <!-- Live Chat Placeholder & External Links -->
+        <div class="col-md-6">
+          <div class="p-4 border rounded bg-light shadow-sm mb-4">
+            <h4 class="text-info mb-3">💬 Live Chat with a Plant Specialist</h4>
+            <p class="small text-muted">
+              Real-time answers for active plant emergencies.
+            </p>
+            <div
+              class="border rounded bg-white p-3 mb-3 chat-box-display"
+              id="chat-window"
+            >
+              <p class="text-secondary small">
+                <em>[System] Specialist Oliver is online.</em>
+              </p>
+              <p class="bg-light p-2 rounded small">
+                <strong>Oliver:</strong> Hello! How can I assist your plant
+                parenting journey today?
+              </p>
+            </div>
+            <div class="input-group">
+              <input
+                type="text"
+                class="form-control"
+                id="chat-input"
+                placeholder="Type message here..."
+              />
+              <button
+                class="btn btn-success"
+                type="button"
+                onclick="sendLiveChatMessage()"
+              >
+                Send
+              </button>
+            </div>
+          </div>
+
+          <!-- Social media links with engaging content -->
+          <div>
+            <h5 class="text-info">Follow Our Journey</h5>
+            <p class="small text-muted">
+              Catch regular plant care tips & behind-the-scenes glimpses:
+            </p>
+            <!-- External links with 'target' blank attribute -->
+            <div class="d-flex gap-3">
+              <a
+                href="https://www.instagram.com"
+                target="_blank"
+                class="btn btn-outline-danger btn-sm"
+                >Instagram</a
+              >
+              <a
+                href="https://www.facebook.com"
+                target="_blank"
+                class="btn btn-outline-primary btn-sm"
+                >Facebook</a
+              >
+              <a
+                href="https://www.pinterest.com"
+                target="_blank"
+                class="btn btn-outline-dark btn-sm"
+                >Pinterest</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+      <p class="mb-0">&copy; 2026 Plant Matchmaker. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
